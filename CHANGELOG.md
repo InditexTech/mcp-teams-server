@@ -5,6 +5,16 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.19]
+
+### Changed
+- Upgraded Python dependencies, including Microsoft Agents, Microsoft Graph,
+  cryptography, HTTP clients, and OpenTelemetry.
+
+### Security
+- Refreshed locked transitive dependencies with current security and maintenance
+  updates.
+
 ## [1.0.18]
 
 ### Changed
