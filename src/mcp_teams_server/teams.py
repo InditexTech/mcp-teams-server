@@ -139,6 +139,7 @@ class TeamsClient:
             type=ActivityTypes.conversation_update,
             service_url=service_url,
             from_property=ChannelAccount(id=self.teams_app_id, name=MCP_BOT_NAME),
+            recipient=ChannelAccount(id=self.teams_app_id, name=MCP_BOT_NAME),
             channel_id="msteams",
             conversation=ConversationAccount(
                 id=self.teams_channel_id,
