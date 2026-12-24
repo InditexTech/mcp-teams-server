@@ -1,6 +1,6 @@
 [project]
 name = "mcp-teams-server"
-version = "1.0.19"
+version = "1.0.20"
 description = "An MCP server implementation for Microsoft Teams integration"
 readme = "README.md"
 keywords = ["mcp", "llm", "automation", "Microsoft Teams"]
@@ -11,11 +11,11 @@ maintainers = [
 license = { text = "Apache-2.0" }
 requires-python = ">=3.12"
 dependencies = [
-    "microsoft-agents-authentication-msal>=1.5.0",
-    "microsoft-agents-activity>=1.5.0",
-    "microsoft-agents-hosting-core>=1.5.0",
-    "microsoft-agents-hosting-msteams>=1.5.0",
-    "microsoft-agents-hosting-aiohttp>=1.5.0",
+    "microsoft-agents-authentication-msal>=1.11.0",
+    "microsoft-agents-activity>=1.11.0",
+    "microsoft-agents-hosting-core>=1.11.0",
+    "microsoft-agents-hosting-msteams>=1.11.0",
+    "microsoft-agents-hosting-aiohttp>=1.11.0",
     "python-dotenv>=1.2.3",
     "mcp[cli]==2.3.0",
     "msgraph-sdk>=1.61.0",
